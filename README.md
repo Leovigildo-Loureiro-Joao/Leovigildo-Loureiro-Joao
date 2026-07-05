@@ -18,9 +18,11 @@
 ## 🧩 Sobre Mim  
 
 Sou um desenvolvedor full-stack comprometido em criar soluções eficientes, limpas e inovadoras.  
-Trabalho com foco em **qualidade**, **escalabilidade** e **performance**, sempre buscando evoluir tecnicamente e criativamente.
+Trabalho com foco em **qualidade**, **escalabilidade** e **performance**, sempre buscando evoluir tecnicamente.
 
-Atualmente, contribuo para o **eduGestor**, um sistema robusto de gestão escolar, enquanto aprofundo conhecimentos em tecnologias modernas e arquitetura de projetos.
+**5 anos de Java** • **2 anos de React** • **Experiência real com startups**
+
+Atualmente, contribuo para o **eduGestor**, um sistema robusto de gestão escolar, enquanto aprofundo conhecimentos em **Arquitectura de Software**, **DDD** e **Clean Code**.
 
 ---
 
@@ -33,11 +35,10 @@ Atualmente, contribuo para o **eduGestor**, um sistema robusto de gestão escola
 ### **💻 Linguagens**
 <div>
   
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
@@ -48,24 +49,36 @@ Atualmente, contribuo para o **eduGestor**, um sistema robusto de gestão escola
 ### **⚙️ Frameworks & Bibliotecas**
 <div>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![JavaFX](https://img.shields.io/badge/JavaFX-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 </div>
 
 ---
 
-### **🔧 Ferramentas & Tecnologias**
+### **🗄️ Bancos de Dados**
+<div>
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+</div>
+
+---
+
+### **🔧 Ferramentas & DevOps**
 <div>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![IntelliJ](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
 
 </div>
 
@@ -75,21 +88,22 @@ Atualmente, contribuo para o **eduGestor**, um sistema robusto de gestão escola
 <!--                  🎯 SEÇÕES PREMIUM                        -->
 <!-- ========================================================= -->
 
-## 🎯 Áreas de Domínio e Interesse
+## 🎯 Áreas de Domínio
 
-- Arquitetura de aplicações web escaláveis  
-- Construção de UIs modernas e performantes  
-- Backend robusto com APIs bem estruturadas  
-- Integração entre desktop e web  
-- Automação, CI/CD e boas práticas  
-- Estudos avançados em engenharia de software  
+- **Backend:** APIs RESTful com Spring Boot, JPA/Hibernate, PostgreSQL
+- **Frontend:** React + TypeScript, Tailwind CSS, Vite
+- **Desktop:** JavaFX (experiência sólida)
+- **Arquitectura:** MVC, DDD, Clean Code, Design Patterns
+- **Bancos de Dados:** PostgreSQL, MySQL, queries optimizadas
+- **Deploy:** Vercel (React), Docker (imagens e containers)
 
 ---
 
 ## 🧠 Filosofia de Programação
 
-> **“Código é mais do que lógica — é estrutura, clareza e propósito.”**  
-> **“A excelência nasce da disciplina diária.”**
+> **"Código é mais do que lógica — é estrutura, clareza e propósito."**  
+> **"IA é copiloto, eu sou o capitão."**  
+> **"A excelência nasce da disciplina diária."**
 
 ---
 
@@ -100,22 +114,34 @@ Atualmente, contribuo para o **eduGestor**, um sistema robusto de gestão escola
 ## 💼 Projetos Destacados
 
 ### 🎓 **eduGestor — Gestão Escolar**
-Sistema profissional para administração escolar, cobrindo módulos pedagógicos, financeiros e administrativos.
+Sistema profissional para administração escolar, cobrindo módulos pedagógicos, financeiros e administrativos.  
+**Stack:** React + Supabase + Dexie (offline-first)
 
-🔗 *Repositório:* **eduGestor no GitHub**
+🔗 [Deploy](https://edugestor-two.vercel.app/) • [GitHub](https://github.com/Leovigildo-Loureiro-Joao/edugestor)
 
 ---
 
 ### 🌐 **Portfólio Master**
-Portfólio digital profissional exibindo projetos, skills e identidade visual.
+Portfólio digital profissional exibindo projetos, skills e identidade visual.  
+**Stack:** React + Spring Boot + Firebase + Docker
 
-🔗 *Repositório:* **Portfolio Master no GitHub**
+🔗 [Deploy](https://portifolio-master-theta.vercel.app/) • [GitHub](https://github.com/Leovigildo-Loureiro-Joao/PortifolioMaster)
 
 ---
 
-<!-- ========================================================= -->
-<!--                     📊 ANALYTICS                           -->
-<!-- ========================================================= -->
+### 🖥️ **BaluarteInfo**
+Aplicação desktop full-stack para gestão de informações.  
+**Stack:** React + Spring Boot + JavaFX + Cloudinary
+
+🔗 [GitHub](https://github.com/Leovigildo-Loureiro-Joao/BaluarteInfo)
+
+---
+
+### 📊 **KBols — Imetro**
+App desktop JavaFX para exames de acesso em Angola. Ciclo completo: Diagnóstico → Planeamento → Leitura → Teste Adaptativo → Bolsas Simuladas.  
+**Stack:** Java + JavaFX + PostgreSQL
+
+---
 
 ## 📊 GitHub Analytics
 
@@ -147,10 +173,9 @@ Portfólio digital profissional exibindo projetos, skills e identidade visual.
 
 <div align="center">
 
-![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
-![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
 
 </div>
 
